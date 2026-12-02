@@ -1,0 +1,7 @@
+{
+  "name": "elise-smoke-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo for scan smoke tests. Do not deploy.",
+  "workspaces": ["server", "client"]
+}
