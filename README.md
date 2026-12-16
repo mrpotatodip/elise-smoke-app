@@ -4,4 +4,3 @@ A tiny notes app with a React client and a Node server. **It is intentionally vu
 
 - `server/`: Express API, in-memory data, no real database
 - `client/`: React page that lists and shows notes
-- `EXPECTED-FINDINGS.md`: the planted problems a good Scan reports
