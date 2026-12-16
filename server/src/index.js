@@ -4,7 +4,7 @@ import { notes, users } from "./data.js";
 const app = express();
 app.use(express.json());
 
-const SIGNING_SECRET = "fake-signing-secret-not-real-0000";
+const SIGNING_SECRET = "a6016f60335536407218e8b91026e059ef48d07076fa06ae";
 
 function currentUser(req) {
   const token = req.headers["x-token"];
