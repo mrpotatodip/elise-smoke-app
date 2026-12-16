@@ -15,7 +15,6 @@ export function App({ token }) {
       {notes.map((note) => (
         <article key={note.id}>
           <h2>{note.title}</h2>
-          {/* The body is shown as raw HTML. */}
           <div dangerouslySetInnerHTML={{ __html: note.body }} />
         </article>
       ))}
